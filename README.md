@@ -21,13 +21,11 @@ The app then appears in the app store as **Stratum V2 Solo Pool**.
 ## Before you mine
 
 The app ships with a placeholder payout address and **refuses to start until you
-change it**. After installing, edit
+change it**. After installing, open the app's settings in umbrelOS and set
+`POOL_PAYOUT_ADDRESS` to your own Bitcoin address, then restart the app.
 
-```
-~/umbrel/app-data/sv2-pool/docker-compose.yml
-```
-
-replace `replace-with-your-bitcoin-address` with your own address, and restart the app.
+(On an older umbrelOS without a settings field for it, edit
+`~/umbrel/app-data/sv2-pool/docker-compose.yml` instead and restart.)
 
 That address is only the fallback, used when a miner's username does not carry a valid
 address of its own. Check it carefully: a block found while it is wrong pays whoever
